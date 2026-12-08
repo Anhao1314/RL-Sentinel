@@ -2,6 +2,8 @@
 
 [English project home](../README.md) · [中文项目首页](../README.zh-CN.md)
 
+[Current status / 当前状态](CURRENT_STATUS.md) · [Agent guidelines / 协作规范](../AGENTS.md)
+
 Start with the task you need to complete. Historical records remain separate from current usage instructions.
 按你的目标选择入口；历史记录与当前使用说明分开维护。
 
@@ -27,8 +29,8 @@ Read the data origin, checkpoint and decision coverage together. A `controlled` 
 
 阅读结果时同时查看数据来源、检查点与决策覆盖率。`controlled` 受控实验不能被视为生产有效性证明；完整性校验不是来源认证，新核心类型检查通过也不等于历史类型债务清零。
 
-## Visual assets / 视觉资源
+## Source and evidence map / 源码与证据
 
-The README has light/dark hero artwork and a compact architecture variant for narrow screens. [Social cover SVG](assets/social-preview.svg) is a source asset, not a claim that the repository's social-preview setting has been changed. Diagram captions describe protocol structure, not additional experiments.
+[Strict replay](../rl_risk_replay/README.md) · [Research](../research/README.md) · [Watchdog](../sentinel_agent/README.md) · [Audit](../audit/README.md) · [Contracts](../contracts/README.md) · [Deployment](../deploy/README.md) · [Scripts](../scripts/README.md).
 
-首页提供明暗主题首图和窄屏架构图。[分享封面 SVG](assets/social-preview.svg)是素材文件，不表示已修改 GitHub 仓库的分享预览设置。图示描述协议结构，不代表新增实验结果。
+[Historical visual assets](assets/README.md) are preserved. The current homepage uses native Markdown rather than decorative images. The social cover source does not imply a changed GitHub social-preview setting.
